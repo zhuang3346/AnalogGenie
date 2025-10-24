@@ -1,0 +1,26 @@
+name: AnalogGenie
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.8
+  - pytorch=2.0.1
+  - torchvision=0.15.2
+  - torchaudio=2.0.2
+  - transformers=4.37.2
+  - numpy=1.24.3
+  - pandas=2.0.3
+  - scipy=1.9.3
+  - scikit-learn=1.3.0
+  - matplotlib
+  - jupyter
+  - tqdm
+  - pip
+  - pip:
+      - gspan-mining==0.2.3
+      - tiktoken==0.7.0
+# 可选补充（如有需要）：
+#      - seaborn
+#      - pytest
+#      - jupyterlab
